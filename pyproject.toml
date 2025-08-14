@@ -1,0 +1,11 @@
+[project]
+name = "retail-data-pipeline-stage1"
+version = "0.1.0"
+description = "Local CSV to SQLite ETL with validation and logging"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas==2.3.1",
+    "python-dotenv==1.1.1",
+    "sqlalchemy==2.0.30",
+    "pyarrow==21.0.0"
+]
